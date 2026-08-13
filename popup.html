@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudyMate AI</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body class="theme-light">
+    <div class="popup-shell">
+      <header class="app-header">
+        <div class="brand-block">
+          <img class="brand-mark" src="icon.svg" alt="StudyMate AI logo" />
+          <div class="brand-text">
+            <span class="brand-kicker">Study companion</span>
+            <h1>StudyMate AI</h1>
+            <p>Smart study assistant for smarter you! 🚀</p>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button id="themeBtn" class="icon-btn" type="button" aria-label="Toggle theme">
+            <svg class="header-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.1" />
+              <path d="M12 1.8v2.2M12 20v2.2M4.93 4.93l1.56 1.56M17.51 17.51l1.56 1.56M1.8 12h2.2M20 12h2.2M4.93 19.07l1.56-1.56M17.51 6.49l1.56-1.56" />
+            </svg>
+          </button>
+          <button id="settingsBtn" class="icon-btn" type="button" aria-label="Open settings">
+            <svg class="header-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 2.7v2.3M12 19v2.3M7.3 7.3l-1.6-1.6M18.3 18.3l-1.6-1.6M2.7 12h2.3M19 12h2.3M7.3 16.7l-1.6 1.6M18.3 5.7l-1.6 1.6" />
+              <circle cx="12" cy="12" r="3.7" />
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <main class="feature-grid">
+        <button class="feature-card feature-blue" id="summarizeBtn" type="button">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 36 36">
+              <defs>
+                <linearGradient id="docGrad" x1="7" y1="6" x2="28" y2="31" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#9AE6FF"/>
+                  <stop offset="1" stop-color="#66D9FF"/>
+                </linearGradient>
+              </defs>
+              <rect x="7" y="5" width="18" height="24" rx="5" fill="url(#docGrad)"/>
+              <path d="M12 14h11M12 19h11M12 24h7" stroke="#F7FBFF" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M23 5v5h6" fill="none" stroke="#DFF6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M25 17l2.2-2.2 4.2 4.2-2.2 2.2-4.2-4.2Z" fill="#FDFEFF" fill-opacity="0.9"/>
+            </svg>
+          </span>
+          <span class="feature-title">Summarize</span>
+          <span class="feature-desc">Summarize any webpage in simple language</span>
+        </button>
+
+        <button class="feature-card feature-purple" id="quizBtn" type="button">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 36 36">
+              <defs>
+                <linearGradient id="quizGrad" x1="8" y1="6" x2="29" y2="31" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#C4B5FD"/>
+                  <stop offset="1" stop-color="#7DD3FC"/>
+                </linearGradient>
+              </defs>
+              <rect x="8" y="6" width="20" height="24" rx="7" fill="url(#quizGrad)"/>
+              <path d="M17 13.5c0-1.6 1.3-2.8 3-2.8 1.8 0 2.9 1.1 2.9 2.7 0 1.7-1 2.5-2.1 3.1-.9.5-1.3 1-1.3 1.8v.3" fill="none" stroke="#F8FAFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="20" cy="23.5" r="1.4" fill="#F8FAFF"/>
+              <path d="M27 9.5l1.6 3 3.4.5-2.5 2.4.6 3.3-3-1.6-3 1.6.6-3.3-2.5-2.4 3.4-.5 1.6-3Z" fill="#F9FBFF" fill-opacity="0.9"/>
+            </svg>
+          </span>
+          <span class="feature-title">Quiz</span>
+          <span class="feature-desc">Generate quiz questions from the page</span>
+        </button>
+
+        <button class="feature-card feature-green" id="timerBtn" type="button">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 36 36">
+              <defs>
+                <linearGradient id="timerGrad" x1="10" y1="7" x2="27" y2="29" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FFD9A8"/>
+                  <stop offset="1" stop-color="#F9A8D4"/>
+                </linearGradient>
+              </defs>
+              <circle cx="18" cy="20" r="9.5" fill="url(#timerGrad)"/>
+              <path d="M18 12v8l5.2 3.1" fill="none" stroke="#FDF7FF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M18 7V4.5M25 8.2l1.8-1.8M11 8.2l-1.8-1.8" stroke="#FDF7FF" stroke-width="2" stroke-linecap="round"/>
+              <path d="M21.5 5.5h-7.2" stroke="#FDF7FF" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="feature-title">Study Timer</span>
+          <span class="feature-desc">Stay focused with Pomodoro timer</span>
+        </button>
+
+        <button class="feature-card feature-orange" id="blockerBtn" type="button">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 36 36">
+              <defs>
+                <linearGradient id="shieldGrad" x1="10" y1="8" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#A5B4FC"/>
+                  <stop offset="1" stop-color="#8B5CF6"/>
+                </linearGradient>
+              </defs>
+              <path d="M18 6.8 27 10v7.5c0 5.8-3.8 9.8-9 12.2-5.2-2.4-9-6.4-9-12.2V10l9-3.2Z" fill="url(#shieldGrad)"/>
+              <path d="M18 12.2v8.4M15.2 15.2h5.6" stroke="#F9FAFF" stroke-width="2.2" stroke-linecap="round"/>
+              <rect x="16.2" y="18.5" width="3.6" height="5.8" rx="1.5" fill="#F59E9E"/>
+              <path d="M18 20v2.6" stroke="#FDF2F2" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="feature-title">Blocker Settings</span>
+          <span class="feature-desc">Block distracting websites during study time</span>
+        </button>
+      </main>
+
+      <div class="tool-row" aria-label="StudyMate tools">
+        <button class="tool-pill tool-blue" id="explainBtn" type="button">
+          <span class="tool-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M6 6.5h9.5a2.5 2.5 0 0 1 2.5 2.5v7.2A2.5 2.5 0 0 1 15.5 18.7H9.1L5.5 20.8V17.6a2.5 2.5 0 0 1-2.5-2.5V9a2.5 2.5 0 0 1 2.5-2.5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              <path d="M9 11.2h5.8M9 14.5h4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="17.8" cy="7.6" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M17.8 5.3v1.6M16.2 7.6h1.6M17.8 9.1v1.7M19.4 7.6h-1.6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          Explain text
+        </button>
+        <button class="tool-pill tool-purple" id="saveNotesBtn" type="button">
+          <span class="tool-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M7 4.5h7.4L18 7.8v11.7a1.5 1.5 0 0 1-1.5 1.5H7A1.5 1.5 0 0 1 5.5 19.5V6A1.5 1.5 0 0 1 7 4.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M14.4 4.5v3.7h3.6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M8.2 11.2h7.2M8.2 14.4h7.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              <path d="M15.7 8.6h2.4l-1.1 2.1-1.3-2.1Z" fill="currentColor"/>
+            </svg>
+          </span>
+          Save notes
+        </button>
+        <button class="tool-pill tool-green" id="saveHighlightsBtn" type="button">
+          <span class="tool-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M7 4.5h8.7L18 7.2v12.5a1.3 1.3 0 0 1-1.3 1.3H7A1.3 1.3 0 0 1 5.7 19.7V5.8A1.3 1.3 0 0 1 7 4.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M9.1 8.5h5.5M9.1 12.1h5.5M9.1 15.8h3.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              <path d="M17.7 5.8 19.1 7l-4.7 4.7-1.4-1.4L17.7 5.8Z" fill="currentColor"/>
+            </svg>
+          </span>
+          Highlights
+        </button>
+        <button class="tool-pill tool-orange" id="flashcardsBtn" type="button">
+          <span class="tool-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M6.5 7.2A1.8 1.8 0 0 1 8.3 5.4h8.2a1.8 1.8 0 0 1 1.8 1.8v7.4a1.8 1.8 0 0 1-1.8 1.8H8.3A1.8 1.8 0 0 1 6.5 14.6V7.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              <path d="M4.5 9.2A1.8 1.8 0 0 1 6.3 7.4h8.2a1.8 1.8 0 0 1 1.8 1.8v7.4a1.8 1.8 0 0 1-1.8 1.8H6.3A1.8 1.8 0 0 1 4.5 16.6V9.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-opacity="0.8"/>
+              <path d="M15.3 7.6l1.3 2.6 2.8.4-2 1.9.5 2.6-2.6-1.3-2.6 1.3.5-2.6-2-1.9 2.8-.4 1.3-2.6Z" fill="currentColor"/>
+            </svg>
+          </span>
+          Flashcards
+        </button>
+      </div>
+
+      <section class="summary-panel" id="summaryPanel">
+        <div class="summary-header">
+          <div class="title-wrap">
+            <span class="summary-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M7.2 4.5h6.1l4.2 4.2v10.8a1.8 1.8 0 0 1-1.8 1.8H7.2A1.8 1.8 0 0 1 5.4 19.5V6.3a1.8 1.8 0 0 1 1.8-1.8Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M13.5 4.5v4.1h4.1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M8.7 12.3h6.7M8.7 15.7h6.7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <path d="M16.4 8.6l1.3 2.8 3 .4-2.2 2.1.5 2.9-2.6-1.4-2.6 1.4.5-2.9-2.2-2.1 3-.4 1.3-2.8Z" fill="currentColor"/>
+              </svg>
+            </span>
+            <h2>Page Summary</h2>
+          </div>
+          <button id="copyBtn" class="copy-btn" type="button">Copy</button>
+        </div>
+
+        <div class="summary-content">
+          <p class="summary-label">Summary:</p>
+          <ul id="summaryList">
+            <li>Digital Electronics and Logic Design Tutorials</li>
+            <li>Difference Between Static CMOS and Dynamic CMOS</li>
+            <li>What is CMOS Fabrication (P-WELL Process)</li>
+            <li>Getting Started with Communication Engineering</li>
+            <li>Difference between Amplitude Modulation and Frequency Modulation</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="workspace-panel">
+        <div class="mini-panel">
+          <div class="mini-header">
+            <span>Saved notes</span>
+            <span id="notesCount" class="mini-badge">0</span>
+          </div>
+          <ul id="notesList" class="mini-list">
+            <li>No notes saved yet.</li>
+          </ul>
+        </div>
+
+        <div class="mini-panel">
+          <div class="mini-header">
+            <span>Flashcards</span>
+            <span id="flashcardsCount" class="mini-badge">0</span>
+          </div>
+          <ul id="flashcardsList" class="mini-list">
+            <li>No flashcards yet.</li>
+          </ul>
+        </div>
+      </section>
+
+      <footer class="assistant-bar">
+        <div class="assistant-info">
+          <div class="assistant-avatar" aria-hidden="true">
+            <svg viewBox="0 0 32 32">
+              <defs>
+                <linearGradient id="botGrad" x1="8" y1="6" x2="25" y2="25" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#E0F2FE"/>
+                  <stop offset="1" stop-color="#C4B5FD"/>
+                </linearGradient>
+              </defs>
+              <rect x="8" y="10" width="16" height="12" rx="5" fill="url(#botGrad)"/>
+              <circle cx="12.7" cy="15.5" r="1.3" fill="#1E2A3A"/>
+              <circle cx="19.3" cy="15.5" r="1.3" fill="#1E2A3A"/>
+              <path d="M13.2 19.3c1.1 1 2.3 1.5 3.8 1.5 1.5 0 2.7-.5 3.8-1.5" fill="none" stroke="#1E2A3A" stroke-width="1.8" stroke-linecap="round"/>
+              <path d="M11 10V8.3A1.3 1.3 0 0 1 12.3 7h7.4A1.3 1.3 0 0 1 21 8.3V10" fill="none" stroke="#E0F2FE" stroke-width="1.7" stroke-linecap="round"/>
+              <path d="M16 5.2v2.6M12.2 6.1l1.2 2.1M19.8 6.1l-1.2 2.1" stroke="#E0F2FE" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span>Keep learning.<br />Keep growing! 🚀</span>
+        </div>
+        <button id="closeBtn" class="close-btn" type="button">Close ×</button>
+      </footer>
+    </div>
+
+    <div id="settingsPanel" class="overlay hidden" aria-hidden="true">
+      <div class="panel-card settings-card">
+        <div class="panel-topbar">
+          <h3>Settings</h3>
+          <button class="close-layer" type="button" data-close="settings">✕</button>
+        </div>
+        <label class="field-label" for="apiKeyInput">Gemini API key</label>
+        <input id="apiKeyInput" type="password" placeholder="Paste your Gemini API key" />
+        <div class="setting-row">
+          <label class="toggle-wrap">
+            <input id="blockerEnabled" type="checkbox" checked />
+            <span>Enable website blocker</span>
+          </label>
+        </div>
+        <button id="saveSettingsBtn" class="primary-action" type="button">Save</button>
+      </div>
+    </div>
+
+    <div id="timerPanel" class="overlay hidden" aria-hidden="true">
+      <div class="panel-card timer-card">
+        <div class="panel-topbar">
+          <h3>Study Timer</h3>
+          <button class="close-layer" type="button" data-close="timer">✕</button>
+        </div>
+        <div class="timer-display" id="timerDisplay">25:00</div>
+        <div class="timer-mode" id="timerMode">Study time</div>
+        <div class="timer-actions">
+          <button id="startTimerBtn" class="primary-action" type="button">Start</button>
+          <button id="pauseTimerBtn" class="ghost-btn" type="button">Pause</button>
+          <button id="resetTimerBtn" class="ghost-btn" type="button">Reset</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="blockerPanel" class="overlay hidden" aria-hidden="true">
+      <div class="panel-card blocker-card">
+        <div class="panel-topbar">
+          <h3>Blocker Settings</h3>
+          <button class="close-layer" type="button" data-close="blocker">✕</button>
+        </div>
+        <label class="field-label" for="websiteInput">Add distracting website</label>
+        <div class="website-input-row">
+          <input id="websiteInput" type="text" placeholder="example.com" />
+          <button id="addWebsiteBtn" class="primary-action" type="button">Add</button>
+        </div>
+        <ul id="blockedList" class="blocked-list"></ul>
+      </div>
+    </div>
+
+    <script src="api.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
